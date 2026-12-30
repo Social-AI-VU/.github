@@ -1,11 +1,13 @@
 ---
 name: Bug report
 about: Create a report to help us improve this repository
-title: "[BUG]"
-labels: bug
+title: ''
+type: Bug
 assignees: ''
 
 ---
+
+<!-- Title: say what goes wrong, without a prefix. Example: Keys are visible in the logs -->
 
 **Describe the bug**
 A clear and concise description of what the bug is.

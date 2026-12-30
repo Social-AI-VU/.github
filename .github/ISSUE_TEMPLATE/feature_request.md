@@ -1,11 +1,13 @@
 ---
 name: Feature request
 about: Suggest an idea for this repository
-title: "[FEATURE]"
-labels: feature
+title: ''
+type: Feature
 assignees: ''
 
 ---
+
+<!-- Title: start with a verb, without a prefix. Example: Add personal Redis accounts -->
 
 **Is your feature request related to a problem? Please describe.**
 A clear and concise description of what the problem is.
